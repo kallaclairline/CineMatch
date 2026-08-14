@@ -1,0 +1,37 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinéMatch</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+    <header class="header">
+        <h1 class="logo">CinéMatch</h1>
+        <input type="text" id="search-bar" placeholder="Rechercher un film ici...">
+        <button id="favorites-toggle" class="favorites-toggle">Favoris(<span id="favorites-count">0</span>)</button>
+    </header>
+    <main class="main">
+        <h2 id="section-title">Films Populaires</h2>
+        <div id="loader" class="loader hidden">Chargement des films...</div>
+        <div id="error-message" class="error hidden"></div> <!--Message d'erreur affiché si le fetch échoue -->
+        <div id="movies-grid" class="movies-grid"></div> <!-- Grille des films -->
+    </main>
+       <div id="favorites-drawer" class="favorites-drawer hidden">
+        <h2>Mes favoris</h2>
+        <div id="favorites-items"></div>
+        <button id="favorites-close">Fermer le favoris</button>
+       </div>
+
+    <div id="movie-modal" class="modal hidden">
+       <div class="modal-content">
+       <button id="modal-close" class="modal-close">✕</button>
+      <div id="modal-body"></div>
+      </div>
+   </div>
+      <!-- ===== SCRIPT ===== -->
+       <script src="script.js"></script>
+
+ </body>
+ </html>
